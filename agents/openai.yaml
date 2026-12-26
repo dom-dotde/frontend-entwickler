@@ -1,8 +1,7 @@
 interface:
-  display_name: Motion Design
-  short_description: Passende Mikrointeraktionen für Apps und Websites
-  default_prompt: Nutze $motion-design, um passende Bewegungen und Rückmeldungen in
-    die Oberfläche einzubauen und zu prüfen.
+  display_name: Frontend-Entwickler
+  short_description: Frontends gestalten, entwickeln und auf Bedienbarkeit prüfen
+  default_prompt: Nutze $frontend-entwickler, um die Oberfläche zu gestalten, umzusetzen und einschließlich der Interaktionen zu prüfen.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
