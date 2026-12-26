@@ -1,27 +1,23 @@
-# Motion Design
+# Frontend-Entwickler
 
-Ein Agent Skill für bewusst eingesetzte, funktionale Mikrointeraktionen und Animationen in Apps, PWAs, Websites und Dashboards. Ergänzt `frontend-design` und funktioniert auch eigenständig.
-
-## Was der Skill leistet
-
-- Wählt passende Übergänge und UI-Rückmeldungen bereits bei der Planung und setzt sie bei Implementierungsaufträgen proaktiv um.
-- Prüft systematisch vorhandene Komponenten: Slider, Karussells, Kalender, Textbereiche, Dropdowns, Formulare, Navigation, Tabellen, Diagramme, Medien, Gesten und Systemzustände.
-- Definiert Richtwerte für Animationen und behandelt unterbrochene Interaktionen sowie Fehler- und Ladezustände.
-- Achtet auf mobile Bedienung, Performance, Tastaturzugang und reduzierte Bewegung.
-- Prüft Interaktionen und unterscheidet Simulationen von echten Gerätetests.
-
-## Installation
-
-Mit dem Skills-CLI:
-
-```sh
-npx skills add https://github.com/dom-dotde/motion-design --skill motion-design
-```
-
-Alternativ die Datei [SKILL.md](SKILL.md) und die Ordner `agents` und `assets` zusammen als Skill `motion-design` in die Skill-Sammlung des gewünschten Agenten übernehmen.
+Ein deutschsprachiger Skill für die Gestaltung, Umsetzung und Prüfung interaktiver Oberflächen. Er verbindet visuelle Gestaltung, verständliche Texte, responsive Entwicklung, Barrierefreiheit und Motion Design. Er ersetzt den bisherigen Skill Motion Design.
 
 ## Verwendung
 
-In Codex beispielsweise: `Nutze $motion-design, um passende Mikrointeraktionen in die Oberfläche einzubauen und zu prüfen.`
+„Nutze $frontend-entwickler, um die Wochenansicht für kleine Bildschirme zu verbessern. Prüfe auch Tastaturbedienung und schnelles Blättern.“
 
-Die vollständige Anleitung ist in [SKILL.md](SKILL.md) enthalten. Keine zusätzlichen Laufzeitabhängigkeiten oder ausführbaren Skripte.
+## Installation
+
+```sh
+npx skills add https://github.com/dom-dotde/frontend-entwickler --skill frontend-entwickler
+```
+
+Das Repository heißt jetzt `frontend-entwickler`. Bei manueller Installation den Ordner `frontend-entwickler` mit [SKILL.md](SKILL.md), `agents`, `assets`, `references` und LICENSE.txt übernehmen. Eine separat installierte Kopie von `motion-design` kann nach der Umstellung entfernt werden.
+
+## Inhalt
+
+- [Arbeitsablauf und Qualitätsprüfung](SKILL.md)
+- [Komponenten und Anwendungsfälle](references/komponenten.md)
+- [Bewegung und Prüffälle](references/bewegung.md)
+
+Teile der Gestaltungshinweise wurden aus [Anthropics Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) ins Deutsche übertragen und angepasst. Die [Apache-Lizenz 2.0](LICENSE.txt) ist beigefügt.
