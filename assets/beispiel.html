@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="ui.css"></head><body>
+<script src="motion.js"></script>
+<script src="ui.js"></script>
+<script>
+let items = [{ id: 'a', name: 'Beispiel', v: 40 }];
+const change = (fn, text) => { const old = structuredClone(items); fn(); UI.render(); UI.toast(text, 'Rückgängig', () => { items = old; UI.render(); }); };
+UI.start({
+  name: 'Name der App',
+  settings: () => UI.sheet('Einstellungen', `<div class="list">${UI.pick('thema', 'Darstellung', [['auto', 'Nach Tageszeit'], ['light', 'Hell'], ['dark', 'Dunkel']], 'auto')}</div>`, { bind: d => { UI.$('#thema', d).onchange = e => UI.setTheme(e.target.value); } }),
+  views: [
+    { id: 'start', label: 'Übersicht', icon: 'home', head: () => ['Alles bereit', '1 Eintrag'],
+      html: () => `<div class="cols"><section class="box"><header><div>
+<h2>Gruppe</h2><p>Stand der Gruppe</p></div></header><div class="tiles">${items.map(i => UI.tileHTML({ id: i.id, name: i.name, icon: 'layers', value: i.v, text: i.v + ' %' })).join('')}</div></section></div>`,
+      bind: r => UI.$$('[data-tile]', r).forEach(el => { const i = items.find(x => x.id === el.dataset.tile); UI.bindTile(el, { value: i.v, tap: () => change(() => { i.v = i.v ? 0 : 100; }, 'Geändert'), set: v => change(() => { i.v = v; }, 'Geändert') }); }),
+      bar: () => ({ scope: 'Alle', actions: [{ icon: 'check', label: 'Alle erledigen', run: () => change(() => items.forEach(i => { i.v = 100; }), 'Alle erledigt') }] }) },
+    { id: 'zahlen', label: 'Verlauf', icon: 'chart', head: () => ['Verlauf', 'Diese Woche'], html: () => `<section class="box">${UI.bars([['Mo', 60, '6'], ['Di', 80, '8']])}</section>` },
+    { id: 'plan', label: 'Planung', icon: 'clock', head: () => ['Planung', 'Nichts geplant'], html: () => '<section class="box empty"><h2>Noch nichts geplant</h2><p>Lege fest, was regelmäßig ansteht.</p></section>' }
+  ]
+});
+</script></body></html>

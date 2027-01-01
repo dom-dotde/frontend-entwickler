@@ -2,6 +2,8 @@
 
 Ein deutschsprachiger Skill für die Gestaltung, Umsetzung und Prüfung interaktiver Oberflächen. Er verbindet visuelle Gestaltung, verständliche Texte, responsive Entwicklung, Barrierefreiheit und Motion Design. Er ersetzt den bisherigen Skill Motion Design.
 
+Für Apps gelten die [Designvorgaben 1.2](references/app-design.md). Die [Beispiel-App](assets/beispiel.html) lässt sich direkt im Browser öffnen, wenn die drei Basisdateien im selben Ordner liegen.
+
 ## Verwendung
 
 „Nutze $frontend-entwickler, um die Wochenansicht für kleine Bildschirme zu verbessern. Prüfe auch Tastaturbedienung und schnelles Blättern.“

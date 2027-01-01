@@ -7,6 +7,15 @@ description: Entwirft, implementiert und prüft Websites, Apps, PWAs, Dashboards
 
 Arbeite vom wichtigsten Bedienweg aus. Entwirf Aussehen, Inhalt, Eingabe, Bewegung und technische Zustände gemeinsam. Liefere bei Bauaufträgen funktionierenden Code im vorhandenen Projekt. Bei einer Beratung oder Prüfung zeige Befunde und konkrete Vorschläge. Bleibe im vereinbarten Umfang.
 
+## Verbindliche Vorgaben für Apps
+
+Lies vor jeder App-Arbeit die [Designvorgaben für Apps, Stand 1.2](references/app-design.md). Sie gelten für Web-Apps, PWAs, Desktop- und native Apps einschließlich einzelner Änderungen und Reviews. Ausdrückliche Nutzerwünsche gehen vor. Für alle übrigen Punkte haben die App-Vorgaben Vorrang vor den allgemeinen Empfehlungen und den beiden weiteren Referenzen. Bei Einzeländerungen bleibe im beauftragten Umfang. Für gewöhnliche Websites gelten die folgenden allgemeinen Abschnitte.
+
+- Die Gestaltung steht fest. Überspringe die Variantenfindung in Abschnitt 2. Frage nur nach unklaren fachlichen Anforderungen.
+- Verwende den Himmel nach Tageszeit, Milchglaskarten, einen stabilen Kopf mit Einstellungen rechts, drei bis fünf schwebende Reiter und Blätter für Details. Nutze kurze deutsche Texte in der du-Form. Übernimm Maße, Bausteine, Gesten, Rückgängig und Schutz vor folgenreichen Aktionen aus der Referenz.
+- Verwende [Basis-CSS](assets/ui.css), [Basis-Bewegung](assets/motion.js) und [Basis-JS](assets/ui.js) in dieser Reihenfolge gemäß Abschnitt 9 der App-Vorgaben. Das [Beispiel](assets/beispiel.html) zeigt die Einbindung. Ergänze eigene Ansichten getrennt von der Basis.
+- Prüfe vor Übergabe alle sieben Punkte in Abschnitt 10 der App-Vorgaben, einschließlich 320, 402 und 1280 px, Tageszeiten, Abbruch von Gesten und reduzierter Bewegung. Berichte über tatsächlich durchgeführte Prüfungen und offene Punkte.
+
 ## 1. Auftrag und Bestand verstehen
 
 - Ermittle Zielgruppe, wichtigste Aufgabe, Nutzungssituation und die Information, die zuerst erkennbar sein muss. Nutze Briefing, Referenzen, echte Inhalte und vorhandenen Code. Kläre offene Fragen, die das Ergebnis grundlegend verändern. Triff für kleinere Lücken nachvollziehbare Annahmen.
